@@ -1,0 +1,76 @@
+/* Tipografía y colores */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eef2f7;
+  color: #333;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 700px;
+}
+
+/* Título */
+h1 {
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+/* Formulario */
+form {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+/* Inputs y selects */
+.form-control, .form-select {
+  border: 1px solid #bbb;
+  transition: border-color 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.4);
+}
+
+/* Botón */
+button {
+  font-size: 1.1rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary {
+  background-color: #3498db;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #2980b9;
+}
+
+/* Etiquetas */
+.form-label {
+  font-weight: 600;
+  color: #444;
+}
+
+/* Textarea */
+textarea {
+  resize: none;
+}
+
+/* Sombras */
+.shadow {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1) !important;
+}
+
+/* Estilo específico para formulario de solicitud de empleo */
+.empleo-form button {
+  background-color: #2980b9; /* azul corporativo */
+  border: none;
+}
+
+.empleo-form button:hover {
+  background-color: #1f618d; /* azul más oscuro */
+}
